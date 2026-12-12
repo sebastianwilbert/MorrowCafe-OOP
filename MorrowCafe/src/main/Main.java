@@ -88,8 +88,6 @@ public class Main {
         System.out.println("6. Exit");
     }
 
-    // ==================== MENU MANAGEMENT ====================
-
     private void manageMenu() {
         int option;
         do {
@@ -237,8 +235,6 @@ public class Main {
         }
     }
 
-    // ==================== CUSTOMER MANAGEMENT ====================
-
     private void manageCustomers() {
         int option;
         do {
@@ -374,8 +370,6 @@ public class Main {
         }
     }
 
-    // ==================== ORDER MANAGEMENT ====================
-
     private void createOrder() {
         try {
             if (menuItemDAO.getAllMenuItems().isEmpty()) {
@@ -479,8 +473,6 @@ public class Main {
             System.err.println("Failed to reset program: " + e.getMessage());
         }
     }
-
-    // ==================== HELPERS ====================
 
     private DiscountType chooseDiscountType() {
         DiscountType[] discountTypes = DiscountType.values();
